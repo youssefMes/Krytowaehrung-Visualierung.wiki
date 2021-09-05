@@ -35,7 +35,7 @@ Returns an array of objects, each object contains data about the asset and its p
 {
    "asset_id":"BTC",
    "name":"Bitcoin",
-   "type_is_crypto":0,
+   "type_is_crypto":1,
    "data_quote_start":"2014-02-24T17:43:05.0000000Z",
    "data_quote_end":"2021-09-05T22:45:50.9334261Z",
    "data_orderbook_start":"2014-02-24T17:43:05.0000000Z",
