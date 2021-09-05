@@ -8,7 +8,7 @@ These two apis provide real-time market data for thousands of markets on 23 exch
 1. Get Assets CandleSticks Data 
 # Route `{API_ENDPOINT}/api/asset/price`
 
-# Response : 
+### Response : 
 Returns an array of objects, each object contains data about the asset open, close ,high , low Price and the time for each candle grouped by candle time
 
 ```json
@@ -28,8 +28,8 @@ Returns an array of objects, each object contains data about the asset open, clo
 ``` 
 
 2. Fetch Assets current prices 
-# Route `{API_ENDPOINT}/api/asset/price`
-# Response : 
+### Route `{API_ENDPOINT}/api/asset/price`
+### Response : 
 Returns an array of objects, each object contains data about the asset and its price see example below
 ```json
 {
