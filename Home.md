@@ -1,1 +1,1 @@
-Welcome to the Krytowaehrung-Visualierung wiki!
+The project is a web application that visualizes cryptocurrency data in various forms. This visualization gives the user an overview of the crypto market by listing the crypto currencies along with their information such as price, 24 hour change. In addition, the user can have an insight into the development of cryptocurrencies through interactive diagrams
